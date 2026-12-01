@@ -18,4 +18,5 @@
 | Affected files | session2/traceability-note.md |
 
 | Verification | how you checked the acceptance criteria |
+| Date | |
 
